@@ -1,5 +1,5 @@
-from p2lib_121109483734 import old_121109483734
+from p2lib_121109483734 import new_121109483734
 
 
-def test_old():
-    assert old_121109483734() == 41
+def test_new():
+    assert new_121109483734() == 41
