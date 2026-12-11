@@ -1,1 +1,1 @@
-X = 1  # pushed after approval
+X = 1  # pushed after validation
